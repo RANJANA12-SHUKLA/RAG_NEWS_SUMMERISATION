@@ -1,0 +1,41 @@
+# -------------------------
+# Python virtual environment
+# -------------------------
+venv/
+.env
+
+# -------------------------
+# Python cache / compiled files
+# -------------------------
+__pycache__/
+*/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------
+# Streamlit cache / config
+# -------------------------
+.streamlit/
+
+# -------------------------
+# Logs and temporary files
+# -------------------------
+*.log
+*.tmp
+
+# -------------------------
+# Optional large data artifacts
+# (keep only small sample data in Git)
+# -------------------------
+data/raw/
+data/cache/
+articles_text/raw/
+
+# -------------------------
+# OS / Editor junk
+# -------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
